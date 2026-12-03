@@ -1,0 +1,1058 @@
+{
+  "version": "2026-11-25d",
+  "currency": "JPY",
+  "taxIncluded": true,
+  "note": "料金は各サービスの公式発表・公式ヘルプを報じた記事などで2026年11月25日に確認した税込価格。アプリ内課金(Google Play・App Store)だと高くなるサービスがあるため、分かっているものは via で分けている。services に無いサービスは金額を空にし、ユーザーが入力する。 price が null のプランは料金を確認できなかったもの(プラン名だけ選べて、金額はユーザーが入力)。priceUsd は米ドル建てのサービス(円の金額は為替と消費税で変わるので price は null にし、ユーザーがカード明細の円の金額を入力する)。 cancelUrl は各サービス公式の解約の案内ページ(2026-11-25確認)。無いサービスは見つからなかったもの。",
+  "services": [
+    {
+      "id": "netflix",
+      "name": "Netflix",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.netflix.com/ja/node/407",
+      "lastChange": "2026-11-14 値上げ",
+      "plans": [
+        {
+          "id": "ads-standard",
+          "name": "広告つきスタンダード",
+          "price": 990,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard",
+          "name": "スタンダード",
+          "price": 1790,
+          "cycle": "monthly"
+        },
+        {
+          "id": "premium",
+          "name": "プレミアム",
+          "price": 2590,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "amazon-prime",
+      "name": "Amazonプライム",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=201910380",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額プラン",
+          "price": 600,
+          "cycle": "monthly"
+        },
+        {
+          "id": "yearly",
+          "name": "年額プラン",
+          "price": 5900,
+          "cycle": "yearly"
+        },
+        {
+          "id": "student-monthly",
+          "name": "Prime Student(月額)",
+          "price": 300,
+          "cycle": "monthly"
+        },
+        {
+          "id": "student-yearly",
+          "name": "Prime Student(年額)",
+          "price": 2950,
+          "cycle": "yearly"
+        }
+      ],
+      "addons": [
+        {
+          "id": "prime-video-ad-free",
+          "name": "Prime Video 広告なしオプション",
+          "price": 390,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "disney-plus",
+      "name": "Disney+",
+      "checkedAt": "2026-11-25",
+      "lastChange": "2026-03-25 値上げ",
+      "plans": [
+        {
+          "id": "standard-monthly",
+          "name": "スタンダード(月額)",
+          "price": 1250,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard-yearly",
+          "name": "スタンダード(年額)",
+          "price": 12500,
+          "cycle": "yearly"
+        },
+        {
+          "id": "premium-monthly",
+          "name": "プレミアム(月額)",
+          "price": 1670,
+          "cycle": "monthly"
+        },
+        {
+          "id": "premium-yearly",
+          "name": "プレミアム(年額)",
+          "price": 16700,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "u-next",
+      "name": "U-NEXT",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.unext.jp/guide/detail/how-to-cancel-the-contract-web",
+      "plans": [
+        {
+          "id": "monthly-web",
+          "name": "月額プラン(Webで登録)",
+          "price": 2189,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "monthly-google-play",
+          "name": "月額プラン(Google Play・Amazon決済)",
+          "price": 2400,
+          "cycle": "monthly",
+          "via": "google_play"
+        }
+      ]
+    },
+    {
+      "id": "hulu",
+      "name": "Hulu",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.hulu.jp/hc/ja/articles/360044685633-Hulu%E3%82%92%E8%A7%A3%E7%B4%84%E3%81%99%E3%82%8B",
+      "lastChange": "2026-10-01 値上げ",
+      "plans": [
+        {
+          "id": "monthly-web",
+          "name": "月額(クレジットカードなど)",
+          "price": 1320,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "monthly-in-app",
+          "name": "月額(Google Play・App Store・Amazon決済)",
+          "price": 1450,
+          "cycle": "monthly",
+          "via": "google_play"
+        },
+        {
+          "id": "disney-set-standard",
+          "name": "Hulu | Disney+ セット スタンダード",
+          "price": 1890,
+          "cycle": "monthly"
+        },
+        {
+          "id": "disney-set-premium",
+          "name": "Hulu | Disney+ セット プレミアム",
+          "price": 2150,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "dazn",
+      "name": "DAZN",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.dazn.com/hc/ja-jp/articles/16194539395613-DAZN%E3%81%AE%E9%80%80%E4%BC%9A%E6%96%B9%E6%B3%95",
+      "plans": [
+        {
+          "id": "standard-monthly",
+          "name": "スタンダード(月額)",
+          "price": 4200,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard-yearly-lump",
+          "name": "スタンダード(年額一括)",
+          "price": 32000,
+          "cycle": "yearly"
+        },
+        {
+          "id": "standard-yearly-split",
+          "name": "スタンダード(年間・月々払い)",
+          "price": 3200,
+          "cycle": "monthly",
+          "memo": "年間契約。12か月終了まで解約できない"
+        },
+        {
+          "id": "global",
+          "name": "グローバル",
+          "price": 980,
+          "cycle": "monthly"
+        }
+      ],
+      "memo": "月額更新の解約は30日前までに通知が必要"
+    },
+    {
+      "id": "youtube-premium",
+      "name": "YouTube Premium",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.google.com/youtube/answer/6308278?hl=ja",
+      "plans": [
+        {
+          "id": "individual",
+          "name": "個人",
+          "price": 1280,
+          "cycle": "monthly"
+        },
+        {
+          "id": "individual-yearly",
+          "name": "個人(年額)",
+          "price": 12800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "family",
+          "name": "ファミリー",
+          "price": 2280,
+          "cycle": "monthly"
+        },
+        {
+          "id": "student",
+          "name": "学生",
+          "price": 780,
+          "cycle": "monthly"
+        },
+        {
+          "id": "lite",
+          "name": "Premium Lite",
+          "price": 780,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "youtube-music-premium",
+      "name": "YouTube Music Premium",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.google.com/youtube/answer/6308278?hl=ja",
+      "plans": [
+        {
+          "id": "individual",
+          "name": "個人",
+          "price": 1080,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "spotify",
+      "name": "Spotify",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.spotify.com/jp/article/cancel-premium/",
+      "plans": [
+        {
+          "id": "standard",
+          "name": "Premium Standard",
+          "price": 1080,
+          "cycle": "monthly"
+        },
+        {
+          "id": "duo",
+          "name": "Premium Duo",
+          "price": 1480,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family",
+          "name": "Premium Family",
+          "price": 1880,
+          "cycle": "monthly"
+        },
+        {
+          "id": "student",
+          "name": "Premium Student",
+          "price": 580,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "apple-music",
+      "name": "Apple Music",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.apple.com/ja-jp/118399",
+      "lastChange": "2026-07-18 値上げ",
+      "plans": [
+        {
+          "id": "individual",
+          "name": "個人",
+          "price": 1180,
+          "cycle": "monthly"
+        },
+        {
+          "id": "individual-yearly",
+          "name": "個人(年額)",
+          "price": 11800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "family",
+          "name": "ファミリー",
+          "price": 1980,
+          "cycle": "monthly"
+        },
+        {
+          "id": "student",
+          "name": "学生",
+          "price": 680,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "amazon-music-unlimited",
+      "name": "Amazon Music Unlimited",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GT4SYLY6SVG9QWBV",
+      "lastChange": "2026-02 値上げ",
+      "plans": [
+        {
+          "id": "individual-prime",
+          "name": "個人(プライム会員)",
+          "price": 1080,
+          "cycle": "monthly"
+        },
+        {
+          "id": "individual-prime-yearly",
+          "name": "個人(プライム会員・年額)",
+          "price": 10800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "individual",
+          "name": "個人(プライム会員以外)",
+          "price": 1180,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family",
+          "name": "ファミリー",
+          "price": 1980,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family-prime-yearly",
+          "name": "ファミリー(プライム会員・年額)",
+          "price": 19800,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "kindle-unlimited",
+      "name": "Kindle Unlimited",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GLSQ4722655M4ZEJ",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額",
+          "price": 980,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "nintendo-switch-online",
+      "name": "Nintendo Switch Online",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.nintendo.com/jp/nso/cancellation/index.html",
+      "lastChange": "2026-07-01 値上げ",
+      "plans": [
+        {
+          "id": "individual-1m",
+          "name": "個人プラン 1か月",
+          "price": 400,
+          "cycle": "monthly"
+        },
+        {
+          "id": "individual-3m",
+          "name": "個人プラン 3か月",
+          "price": 1000,
+          "cycle": "everyNMonths",
+          "months": 3
+        },
+        {
+          "id": "individual-12m",
+          "name": "個人プラン 12か月",
+          "price": 3000,
+          "cycle": "yearly"
+        },
+        {
+          "id": "family-12m",
+          "name": "ファミリープラン 12か月",
+          "price": 5800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "expansion-individual-12m",
+          "name": "追加パック 個人プラン 12か月",
+          "price": 5900,
+          "cycle": "yearly"
+        },
+        {
+          "id": "expansion-family-12m",
+          "name": "追加パック ファミリープラン 12か月",
+          "price": 9900,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "icloud-plus",
+      "name": "iCloud+",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.apple.com/ja-jp/108318",
+      "lastChange": "2026-07-18 値上げ",
+      "plans": [
+        {
+          "id": "50gb",
+          "name": "50GB",
+          "price": 180,
+          "cycle": "monthly"
+        },
+        {
+          "id": "200gb",
+          "name": "200GB",
+          "price": 540,
+          "cycle": "monthly"
+        },
+        {
+          "id": "2tb",
+          "name": "2TB",
+          "price": 1800,
+          "cycle": "monthly"
+        },
+        {
+          "id": "6tb",
+          "name": "6TB",
+          "price": 5500,
+          "cycle": "monthly"
+        },
+        {
+          "id": "12tb",
+          "name": "12TB",
+          "price": 11000,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "apple-tv",
+      "name": "Apple TV",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.apple.com/ja-jp/118398",
+      "lastChange": "2026-07-18 値上げ",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額",
+          "price": 1200,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.claude.com/ja/articles/8325617-pro-max-%E3%81%BE%E3%81%9F%E3%81%AFultra%E3%82%B5%E3%83%96%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%82%B7%E3%83%A7%E3%83%B3%E3%82%92%E3%82%AD%E3%83%A3%E3%83%B3%E3%82%BB%E3%83%AB%E3%81%99%E3%82%8B",
+      "memo": "米ドル建て(Web版の価格)。日本の利用者には別に消費税がかかる。スマホのアプリ内課金では料金が異なる場合がある。ほかにUltraプランもある(料金は公式で確認)",
+      "plans": [
+        {
+          "id": "pro-monthly",
+          "name": "Pro(月払い)",
+          "price": null,
+          "cycle": "monthly",
+          "priceUsd": 20
+        },
+        {
+          "id": "pro-yearly",
+          "name": "Pro(年払い)",
+          "price": null,
+          "cycle": "yearly",
+          "priceUsd": 200
+        },
+        {
+          "id": "max-5x",
+          "name": "Max 5x",
+          "price": null,
+          "cycle": "monthly",
+          "priceUsd": 100
+        },
+        {
+          "id": "max-20x",
+          "name": "Max 20x",
+          "price": null,
+          "cycle": "monthly",
+          "priceUsd": 200
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "name": "ChatGPT",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.openai.com/ja-jp/articles/7232927-how-do-i-cancel-my-chatgpt-subscription",
+      "memo": "2026年1月から日本向けは円建て・税込。年払いは無い。アプリ内課金は料金が異なる場合がある",
+      "plans": [
+        {
+          "id": "go",
+          "name": "Go",
+          "price": 1400,
+          "cycle": "monthly"
+        },
+        {
+          "id": "plus",
+          "name": "Plus",
+          "price": 3000,
+          "cycle": "monthly"
+        },
+        {
+          "id": "pro-5x",
+          "name": "Pro 5x",
+          "price": 16800,
+          "cycle": "monthly"
+        },
+        {
+          "id": "pro-20x",
+          "name": "Pro 20x",
+          "price": 30000,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "google-one",
+      "name": "Google One / Google AI",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.google.com/googleone/answer/9056360?hl=ja",
+      "memo": "Gemini の有料プランは Google AI Plus/Pro/Ultra。Basic・Standard・Ultra の円の料金は未確認",
+      "plans": [
+        {
+          "id": "basic",
+          "name": "Basic(100GB)",
+          "price": null,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard",
+          "name": "Standard(200GB)",
+          "price": null,
+          "cycle": "monthly"
+        },
+        {
+          "id": "ai-plus",
+          "name": "Google AI Plus",
+          "price": 1200,
+          "cycle": "monthly"
+        },
+        {
+          "id": "ai-pro",
+          "name": "Google AI Pro",
+          "price": 2900,
+          "cycle": "monthly"
+        },
+        {
+          "id": "ai-ultra",
+          "name": "Google AI Ultra",
+          "price": null,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "microsoft-365",
+      "name": "Microsoft 365",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.microsoft.com/ja-jp/accounts-billing/subscriptions/cancel-a-microsoft-365-subscription",
+      "plans": [
+        {
+          "id": "personal-monthly",
+          "name": "Personal(月払い)",
+          "price": 2130,
+          "cycle": "monthly"
+        },
+        {
+          "id": "personal-yearly",
+          "name": "Personal(年払い)",
+          "price": 21300,
+          "cycle": "yearly"
+        },
+        {
+          "id": "family-monthly",
+          "name": "Family(月払い)",
+          "price": 2740,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family-yearly",
+          "name": "Family(年払い)",
+          "price": 27400,
+          "cycle": "yearly"
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": 3200,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "ps-plus",
+      "name": "PlayStation Plus",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.playstation.com/ja-jp/support/subscriptions/cancel-playstation-plus/",
+      "plans": [
+        {
+          "id": "essential-1m",
+          "name": "エッセンシャル 1か月",
+          "price": 850,
+          "cycle": "monthly"
+        },
+        {
+          "id": "essential-3m",
+          "name": "エッセンシャル 3か月",
+          "price": 2150,
+          "cycle": "everyNMonths",
+          "months": 3
+        },
+        {
+          "id": "essential-12m",
+          "name": "エッセンシャル 12か月",
+          "price": 6800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "extra-1m",
+          "name": "エクストラ 1か月",
+          "price": 1300,
+          "cycle": "monthly"
+        },
+        {
+          "id": "extra-3m",
+          "name": "エクストラ 3か月",
+          "price": 3600,
+          "cycle": "everyNMonths",
+          "months": 3
+        },
+        {
+          "id": "extra-12m",
+          "name": "エクストラ 12か月",
+          "price": 11700,
+          "cycle": "yearly"
+        },
+        {
+          "id": "premium-1m",
+          "name": "プレミアム 1か月",
+          "price": 1550,
+          "cycle": "monthly"
+        },
+        {
+          "id": "premium-3m",
+          "name": "プレミアム 3か月",
+          "price": 4300,
+          "cycle": "everyNMonths",
+          "months": 3
+        },
+        {
+          "id": "premium-12m",
+          "name": "プレミアム 12か月",
+          "price": 13900,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "xbox-game-pass",
+      "name": "Xbox Game Pass",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.xbox.com/ja-JP/help/subscriptions-billing/manage-subscriptions/cancel-recurring-billing-or-subscription",
+      "lastChange": "2026-04-21 Ultimate・PCを値下げ",
+      "plans": [
+        {
+          "id": "essential",
+          "name": "Essential",
+          "price": 850,
+          "cycle": "monthly"
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "price": 1300,
+          "cycle": "monthly"
+        },
+        {
+          "id": "ultimate",
+          "name": "Ultimate",
+          "price": 1550,
+          "cycle": "monthly"
+        },
+        {
+          "id": "pc",
+          "name": "PC Game Pass",
+          "price": 1300,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "adobe-cc",
+      "name": "Adobe Creative Cloud",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://helpx.adobe.com/jp/manage-account/using/cancel-subscription.html",
+      "memo": "年間プラン(月々払い)の価格。年間契約の途中で解約すると解約料がかかる場合がある",
+      "plans": [
+        {
+          "id": "cc-pro",
+          "name": "Creative Cloud Pro(全アプリ)",
+          "price": 9080,
+          "cycle": "monthly"
+        },
+        {
+          "id": "single-app",
+          "name": "単体プラン(Photoshopなど1つ)",
+          "price": 3280,
+          "cycle": "monthly"
+        },
+        {
+          "id": "photo",
+          "name": "フォト",
+          "price": 2380,
+          "cycle": "monthly"
+        },
+        {
+          "id": "lightroom",
+          "name": "Lightroom",
+          "price": 1480,
+          "cycle": "monthly"
+        },
+        {
+          "id": "acrobat-pro",
+          "name": "Acrobat Pro",
+          "price": 2530,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "d-anime",
+      "name": "dアニメストア",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://animestore.docomo.ne.jp/animestore/CF/help_qa_cancel",
+      "lastChange": "2026-02-01 値上げ",
+      "plans": [
+        {
+          "id": "web",
+          "name": "月額(Webで登録)",
+          "price": 660,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "app",
+          "name": "月額(アプリ内課金)",
+          "price": 760,
+          "cycle": "monthly",
+          "via": "google_play"
+        }
+      ]
+    },
+    {
+      "id": "dmm-tv",
+      "name": "DMM TV",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://support.dmm.com/premium/article/47504",
+      "plans": [
+        {
+          "id": "web",
+          "name": "DMMプレミアム(Webで登録)",
+          "price": 550,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "app",
+          "name": "DMMプレミアム(アプリ内課金)",
+          "price": 650,
+          "cycle": "monthly",
+          "via": "google_play"
+        }
+      ]
+    },
+    {
+      "id": "abema",
+      "name": "ABEMA",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.abema.tv/hc/ja/articles/360013441412-%E6%9C%89%E6%96%99%E3%81%AE%E8%A6%96%E8%81%B4%E3%83%97%E3%83%A9%E3%83%B3%E3%82%92%E8%A7%A3%E7%B4%84%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95",
+      "plans": [
+        {
+          "id": "ads",
+          "name": "ABEMAプレミアム 広告つき",
+          "price": 680,
+          "cycle": "monthly"
+        },
+        {
+          "id": "no-ads",
+          "name": "ABEMAプレミアム",
+          "price": 1180,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "lemino",
+      "name": "Lemino",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.docomo.ne.jp/faq/detail?faqId=480812",
+      "plans": [
+        {
+          "id": "premium",
+          "name": "Leminoプレミアム",
+          "price": 1540,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "telasa",
+      "name": "TELASA",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.telasa.jp/faq/category/cancel/",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額",
+          "price": 990,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "fod",
+      "name": "FOD",
+      "checkedAt": "2026-11-25",
+      "plans": [
+        {
+          "id": "premium",
+          "name": "FODプレミアム",
+          "price": 976,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "line-music",
+      "name": "LINE MUSIC",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.line.me/LINEMusic/android/categoryId/200000172/3/pc?lang=ja",
+      "memo": "2026年9月にプラン名が「LINE MUSIC with LYPプレミアム エンジョイ」に変わったが料金は同じ",
+      "plans": [
+        {
+          "id": "general-store",
+          "name": "一般(LINE STOREで決済)",
+          "price": 980,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "general-store-yearly",
+          "name": "一般・年額(LINE STOREで決済)",
+          "price": 9600,
+          "cycle": "yearly",
+          "via": "web"
+        },
+        {
+          "id": "general-app",
+          "name": "一般(アプリ内課金)",
+          "price": 1080,
+          "cycle": "monthly",
+          "via": "google_play"
+        },
+        {
+          "id": "general-app-yearly",
+          "name": "一般・年額(アプリ内課金)",
+          "price": 10800,
+          "cycle": "yearly",
+          "via": "google_play"
+        },
+        {
+          "id": "student-store",
+          "name": "学生(LINE STOREで決済)",
+          "price": 480,
+          "cycle": "monthly",
+          "via": "web"
+        },
+        {
+          "id": "student-app",
+          "name": "学生(アプリ内課金)",
+          "price": 580,
+          "cycle": "monthly",
+          "via": "google_play"
+        },
+        {
+          "id": "family",
+          "name": "ファミリー",
+          "price": 1680,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family-yearly",
+          "name": "ファミリー・年額",
+          "price": 16800,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "awa",
+      "name": "AWA",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://guide.awa.fm/hc/ja/articles/115009409488-%E3%83%97%E3%83%A9%E3%83%B3%E3%82%92%E8%A7%A3%E7%B4%84%E3%81%97%E3%81%9F%E3%81%84",
+      "memo": "アプリ内課金の料金は未確認(高くなる場合がある)",
+      "plans": [
+        {
+          "id": "standard",
+          "name": "STANDARD(月額)",
+          "price": 980,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard-yearly",
+          "name": "STANDARD(年額)",
+          "price": 9800,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "audible",
+      "name": "Audible",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.audible.co.jp/s/article/cancel-membership?language=ja",
+      "memo": "年額払いは無い",
+      "plans": [
+        {
+          "id": "premium",
+          "name": "プレミアムプラン",
+          "price": 1500,
+          "cycle": "monthly"
+        },
+        {
+          "id": "standard",
+          "name": "スタンダードプラン",
+          "price": 880,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "rakuten-magazine",
+      "name": "楽天マガジン",
+      "checkedAt": "2026-11-25",
+      "lastChange": "2026-05-14 値上げ",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額プラン",
+          "price": 597,
+          "cycle": "monthly"
+        },
+        {
+          "id": "3months",
+          "name": "3か月プラン",
+          "price": 1650,
+          "cycle": "everyNMonths",
+          "months": 3
+        },
+        {
+          "id": "yearly",
+          "name": "年額プラン",
+          "price": 5980,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "d-magazine",
+      "name": "dマガジン",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.docomo.ne.jp/faq/detail?faqId=242309",
+      "memo": "日割りなし。毎月1日に1か月分がかかる",
+      "plans": [
+        {
+          "id": "monthly",
+          "name": "月額",
+          "price": 580,
+          "cycle": "monthly"
+        }
+      ]
+    },
+    {
+      "id": "canva",
+      "name": "Canva",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://www.canva.com/ja_jp/help/cancel-canva-plan/",
+      "plans": [
+        {
+          "id": "pro-monthly",
+          "name": "Canvaプロ(月払い)",
+          "price": 1180,
+          "cycle": "monthly"
+        },
+        {
+          "id": "pro-yearly",
+          "name": "Canvaプロ(年払い)",
+          "price": 11800,
+          "cycle": "yearly"
+        },
+        {
+          "id": "business-yearly",
+          "name": "Canvaビジネス(年払い・1人あたり)",
+          "price": 18800,
+          "cycle": "yearly"
+        }
+      ]
+    },
+    {
+      "id": "dropbox",
+      "name": "Dropbox",
+      "checkedAt": "2026-11-25",
+      "cancelUrl": "https://help.dropbox.com/ja-jp/plans/downgrade-dropbox-individual-plans",
+      "memo": "公式の料金ページは月払い/年払いの切り替え表示。年払いの金額とFamilyの料金は申込画面で確認",
+      "plans": [
+        {
+          "id": "plus",
+          "name": "Plus(2TB)",
+          "price": 1200,
+          "cycle": "monthly"
+        },
+        {
+          "id": "professional",
+          "name": "Professional(3TB)",
+          "price": 2000,
+          "cycle": "monthly"
+        },
+        {
+          "id": "family",
+          "name": "Family(6人で2TB)",
+          "price": null,
+          "cycle": "monthly"
+        }
+      ]
+    }
+  ]
+}
